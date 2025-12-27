@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* DEBUG STYLE — SHOULD TURN SCREEN RED */
+body {
+  background-color: red;
+}

@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f8f8f8;
+}
+
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  background: white;
+}
+
+.hero span {
+  color: #a855f7;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+}
+
+.card {
+  border-radius: 16px;
+  padding: 30px;
+  margin: 20px;
+}
+
+.green {
+  background: #d1fae5;
+}
+
+.steps .step {
+  margin: 10px 0;
+}
+
+.community {
+  background: #fde68a;
+}
+
+.cta {
+  background: #a855f7;
+  color: white;
+}
+
+.footer {
+  background: #111;
+  color: white;
+  padding: 20px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: black;
+  color: white;
+}
